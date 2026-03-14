@@ -11,3 +11,6 @@ Repositorio para practicar trabajo con Git y GitHub.
 Ejemplo de comando:
 
 git push
+
+## Trabajo con ramas
+Git permite trabajar en ramas independientes.
